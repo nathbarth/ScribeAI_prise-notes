@@ -1,0 +1,1 @@
+# ScribeAI - prise de notes
